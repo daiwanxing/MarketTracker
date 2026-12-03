@@ -233,8 +233,8 @@
       },
       "monthly": {
         "year": 2026,
-        "month": 10,
-        "nino34": 3.25,
+        "month": 11,
+        "nino34": 3.2,
         "sourceUrl": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
       },
       "oni": {
