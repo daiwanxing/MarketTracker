@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-04 01:51",
+  "snapshot": "2026-12-04 17:29",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -9,35 +9,35 @@
     "sox": {
       "name": "费城半导体指数",
       "symbol": "^SOX",
-      "price": 10050.06,
-      "chg": "+4.40%",
+      "price": 10002.29,
+      "chg": "+3.90%",
       "chgClass": "up",
       "previousClose": 9626.8,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-03",
-      "src": "^SOX 12-04 01:51 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-04 17:29 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
       "symbol": "000688.SS",
-      "price": 1383.2,
-      "chg": "-1.04%",
+      "price": 1361.08,
+      "chg": "-1.60%",
       "chgClass": "down",
-      "previousClose": 1397.74,
+      "previousClose": 1383.2,
       "tradingStatus": "LIVE",
-      "sessionDate": "2026-12-03",
-      "src": "000688.SS 12-04 01:51 上海 · Yahoo Finance (000688.SS)"
+      "sessionDate": "2026-12-04",
+      "src": "000688.SS 12-04 17:29 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
       "symbol": "^KS11",
-      "price": 5518.27,
-      "chg": "+3.17%",
-      "chgClass": "up",
-      "previousClose": 5348.86,
+      "price": 5241.55,
+      "chg": "-5.01%",
+      "chgClass": "down",
+      "previousClose": 5518.27,
       "tradingStatus": "LIVE",
-      "sessionDate": "2026-12-03",
-      "src": "^KS11 12-04 01:51 上海 · Yahoo Finance (^KS11)"
+      "sessionDate": "2026-12-04",
+      "src": "^KS11 12-04 17:29 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -339,7 +339,7 @@
         -26.87,
         -23.43,
         -25.41,
-        -22.13
+        -22.5
       ],
       "kospi": [
         0.0,
@@ -593,7 +593,7 @@
         -10.93,
         -13.78,
         -12.24,
-        -13.31
+        -12.24
       ]
     }
   },
@@ -737,19 +737,19 @@
   ],
   "footer": "行情快照每小时由 GitHub Actions 定时刷新 · 数据来源包括 Yahoo Finance、行业公开资讯及官方数据发布 · 个人市场追踪框架，不构成投资建议",
   "crowding": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "label": "极端过热",
     "zone": "danger",
     "methodNote": "申万电子+计算机+传媒+通信成交额 / 沪深两市成交额",
     "turnoverShare": {
-      "value": 47.64,
-      "tmtAmountYi": 7756.79,
-      "marketAmountYi": 16282.7,
+      "value": 49.05,
+      "tmtAmountYi": 9923.37,
+      "marketAmountYi": 20232.61,
       "label": "TMT 成交额占比",
       "unit": "%",
       "desc": "申万电子+计算机+传媒+通信四行业成交额合计 / 沪深全市场成交额"
     },
-    "src": "申万一级行业与沪深市场快照 (asOf: 2026-12-03)",
+    "src": "申万一级行业与沪深市场快照 (asOf: 2026-12-04)",
     "isHolidayFrozen": false
   },
   "closingReview": {
@@ -769,21 +769,21 @@
       {
         "symbol": "000688.SS",
         "name": "科创50指数",
-        "status": "PRE_MARKET",
-        "statusLabel": "待开盘 09:30",
-        "price": 1383.2,
-        "chg": "-1.04%",
+        "status": "CLOSED",
+        "statusLabel": "已收盘 15:00",
+        "price": 1361.08,
+        "chg": "-1.60%",
         "chgClass": "down",
         "role": "境内科技核心资产定价基准"
       },
       {
         "symbol": "^KS11",
         "name": "韩国KOSPI综合",
-        "status": "TRADING",
-        "statusLabel": "盘中交易 08:00-14:30",
-        "price": 5518.27,
-        "chg": "+3.17%",
-        "chgClass": "up",
+        "status": "CLOSED",
+        "statusLabel": "已收盘 14:30",
+        "price": 5241.55,
+        "chg": "-5.01%",
+        "chgClass": "down",
         "role": "全球存储与代工制造周期锚"
       },
       {
@@ -791,8 +791,8 @@
         "name": "费城半导体指数",
         "status": "CLOSED",
         "statusLabel": "已收盘 04:00",
-        "price": 10050.06,
-        "chg": "+4.40%",
+        "price": 10002.29,
+        "chg": "+3.90%",
         "chgClass": "up",
         "role": "全球AI算力先导资产定价基准"
       }
@@ -944,13 +944,12 @@
       "zone": "warning",
       "v": "高于平常",
       "watch": "7%–9% 算平常。高于这个区间，说明全市场借钱买入变多。",
-      "value": 11.01,
-      "asOf": "2026-12-02",
-      "buyYi": 2002.22,
-      "marketAmountYi": 18182.76,
-      "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-02",
+      "value": 10.75,
+      "asOf": "2026-12-03",
+      "buyYi": 1750.71,
+      "marketAmountYi": 16282.7,
+      "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-03",
       "dates": [
-        "09-02",
         "09-03",
         "09-04",
         "09-07",
@@ -1009,10 +1008,10 @@
         "11-27",
         "11-30",
         "12-01",
-        "12-02"
+        "12-02",
+        "12-03"
       ],
       "shares": [
-        8.37,
         8.49,
         8.26,
         8.97,
@@ -1071,7 +1070,8 @@
         9.2,
         11.8,
         10.41,
-        11.01
+        11.01,
+        10.75
       ]
     }
   },
