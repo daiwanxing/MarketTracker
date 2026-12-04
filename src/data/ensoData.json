@@ -238,9 +238,9 @@
         "sourceUrl": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
       },
       "oni": {
-        "season": "ASO",
+        "season": "SON",
         "year": 2026,
-        "value": 2.46,
+        "value": 2.73,
         "sourceUrl": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
       }
     },
@@ -258,14 +258,14 @@
       },
       "rnino34": {
         "year": 2026,
-        "month": 10,
-        "value": 2.16,
+        "month": 11,
+        "value": 2.09,
         "sourceUrl": "https://www.cpc.ncep.noaa.gov/data/indices/Rnino34.ascii.txt"
       },
       "roni": {
-        "season": "ASO",
+        "season": "SON",
         "year": 2026,
-        "value": 1.97,
+        "value": 2.15,
         "sourceUrl": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt"
       }
     }
