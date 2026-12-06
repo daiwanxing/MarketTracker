@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-06 09:29",
+  "snapshot": "2026-12-06 17:55",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,7 +15,7 @@
       "previousClose": 10002.29,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-04",
-      "src": "^SOX 12-06 09:29 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-06 17:55 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -26,7 +26,7 @@
       "previousClose": 1383.2,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-04",
-      "src": "000688.SS 12-06 09:29 上海 · Yahoo Finance (000688.SS)"
+      "src": "000688.SS 12-06 17:55 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
@@ -37,7 +37,7 @@
       "previousClose": 5518.27,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-04",
-      "src": "^KS11 12-06 09:29 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 12-06 17:55 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -769,8 +769,8 @@
       {
         "symbol": "000688.SS",
         "name": "科创50指数",
-        "status": "PRE_MARKET",
-        "statusLabel": "待开盘 09:30",
+        "status": "CLOSED",
+        "statusLabel": "已收盘 15:00",
         "price": 1361.08,
         "chg": "-1.60%",
         "chgClass": "down",
@@ -779,8 +779,8 @@
       {
         "symbol": "^KS11",
         "name": "韩国KOSPI综合",
-        "status": "TRADING",
-        "statusLabel": "盘中交易 08:00-14:30",
+        "status": "CLOSED",
+        "statusLabel": "已收盘 14:30",
         "price": 5241.55,
         "chg": "-5.01%",
         "chgClass": "down",
