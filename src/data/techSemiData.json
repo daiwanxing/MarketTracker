@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-09 05:46",
+  "snapshot": "2026-12-09 14:27",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,29 +15,29 @@
       "previousClose": 8991.85,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-08",
-      "src": "^SOX 12-09 05:46 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-09 14:27 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
       "symbol": "000688.SS",
-      "price": 1366.16,
-      "chg": "+2.85%",
+      "price": 1383.19,
+      "chg": "+1.25%",
       "chgClass": "up",
-      "previousClose": 1328.37,
+      "previousClose": 1366.16,
       "tradingStatus": "LIVE",
-      "sessionDate": "2026-12-08",
-      "src": "000688.SS 12-09 05:46 上海 · Yahoo Finance (000688.SS)"
+      "sessionDate": "2026-12-09",
+      "src": "000688.SS 12-09 14:27 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
       "symbol": "^KS11",
-      "price": 5328.41,
-      "chg": "+2.00%",
-      "chgClass": "up",
-      "previousClose": 5223.94,
+      "price": 5261.79,
+      "chg": "-1.25%",
+      "chgClass": "down",
+      "previousClose": 5328.41,
       "tradingStatus": "LIVE",
-      "sessionDate": "2026-12-08",
-      "src": "^KS11 12-09 05:46 上海 · Yahoo Finance (^KS11)"
+      "sessionDate": "2026-12-09",
+      "src": "^KS11 12-09 14:27 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -593,7 +593,7 @@
         -16.91,
         -17.88,
         -20.22,
-        -17.54
+        -20.22
       ]
     }
   },
@@ -737,19 +737,19 @@
   ],
   "footer": "行情快照每小时由 GitHub Actions 定时刷新 · 数据来源包括 Yahoo Finance、行业公开资讯及官方数据发布 · 个人市场追踪框架，不构成投资建议",
   "crowding": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "label": "极端过热",
     "zone": "danger",
     "methodNote": "申万电子+计算机+传媒+通信成交额 / 沪深两市成交额",
     "turnoverShare": {
-      "value": 44.67,
-      "tmtAmountYi": 6957.84,
-      "marketAmountYi": 15577.41,
+      "value": 45.33,
+      "tmtAmountYi": 5648.97,
+      "marketAmountYi": 12461.05,
       "label": "TMT 成交额占比",
       "unit": "%",
       "desc": "申万电子+计算机+传媒+通信四行业成交额合计 / 沪深全市场成交额"
     },
-    "src": "申万一级行业与沪深市场快照 (asOf: 2026-12-08)",
+    "src": "申万一级行业与沪深市场快照 (asOf: 2026-12-09)",
     "isHolidayFrozen": false
   },
   "closingReview": {
@@ -769,10 +769,10 @@
       {
         "symbol": "000688.SS",
         "name": "科创50指数",
-        "status": "PRE_MARKET",
-        "statusLabel": "待开盘 09:30",
-        "price": 1366.16,
-        "chg": "+2.85%",
+        "status": "TRADING",
+        "statusLabel": "盘中交易 09:30-15:00",
+        "price": 1383.19,
+        "chg": "+1.25%",
         "chgClass": "up",
         "role": "境内科技核心资产定价基准"
       },
@@ -781,9 +781,9 @@
         "name": "韩国KOSPI综合",
         "status": "TRADING",
         "statusLabel": "盘中交易 08:00-14:30",
-        "price": 5328.41,
-        "chg": "+2.00%",
-        "chgClass": "up",
+        "price": 5261.79,
+        "chg": "-1.25%",
+        "chgClass": "down",
         "role": "全球存储与代工制造周期锚"
       },
       {
@@ -941,16 +941,15 @@
       "k": "两融买入强度",
       "metric": "两市融资买入额 / 两市成交额",
       "status": "live",
-      "zone": "neutral",
-      "v": "平常",
+      "zone": "warning",
+      "v": "高于平常",
       "watch": "7%–9% 算平常。高于这个区间，说明全市场借钱买入变多。",
-      "value": 8.98,
-      "asOf": "2026-12-07",
-      "buyYi": 1413.62,
-      "marketAmountYi": 15743.19,
-      "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-07",
+      "value": 10.03,
+      "asOf": "2026-12-08",
+      "buyYi": 1563.01,
+      "marketAmountYi": 15577.41,
+      "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-08",
       "dates": [
-        "09-07",
         "09-08",
         "09-09",
         "09-10",
@@ -1009,10 +1008,10 @@
         "12-02",
         "12-03",
         "12-04",
-        "12-07"
+        "12-07",
+        "12-08"
       ],
       "shares": [
-        8.97,
         8.72,
         8.35,
         8.28,
@@ -1071,7 +1070,8 @@
         11.01,
         10.75,
         9.72,
-        8.98
+        8.98,
+        10.03
       ]
     }
   },
