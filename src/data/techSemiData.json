@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-16 23:05",
+  "snapshot": "2026-12-17 06:54",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -9,13 +9,13 @@
     "sox": {
       "name": "费城半导体指数",
       "symbol": "^SOX",
-      "price": 9250.39,
-      "chg": "+4.64%",
+      "price": 9369.93,
+      "chg": "+5.99%",
       "chgClass": "up",
       "previousClose": 8840.19,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-16",
-      "src": "^SOX 12-16 23:05 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-17 06:54 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -26,7 +26,7 @@
       "previousClose": 1343.8,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-16",
-      "src": "000688.SS 12-16 23:05 上海 · Yahoo Finance (000688.SS)"
+      "src": "000688.SS 12-17 06:54 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
@@ -37,7 +37,7 @@
       "previousClose": 5010.04,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-16",
-      "src": "^KS11 12-16 23:05 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 12-17 06:54 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -339,7 +339,7 @@
         -37.36,
         -39.28,
         -39.59,
-        -36.79
+        -35.97
       ],
       "kospi": [
         0.0,
@@ -769,8 +769,8 @@
       {
         "symbol": "000688.SS",
         "name": "科创50指数",
-        "status": "CLOSED",
-        "statusLabel": "已收盘 15:00",
+        "status": "PRE_MARKET",
+        "statusLabel": "待开盘 09:30",
         "price": 1343.79,
         "chg": "-0.00%",
         "chgClass": "down",
@@ -779,8 +779,8 @@
       {
         "symbol": "^KS11",
         "name": "韩国KOSPI综合",
-        "status": "CLOSED",
-        "statusLabel": "已收盘 14:30",
+        "status": "TRADING",
+        "statusLabel": "盘中交易 08:00-14:30",
         "price": 5039.69,
         "chg": "+0.59%",
         "chgClass": "up",
@@ -791,8 +791,8 @@
         "name": "费城半导体指数",
         "status": "CLOSED",
         "statusLabel": "已收盘 04:00",
-        "price": 9250.39,
-        "chg": "+4.64%",
+        "price": 9369.93,
+        "chg": "+5.99%",
         "chgClass": "up",
         "role": "全球AI算力先导资产定价基准"
       }
