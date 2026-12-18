@@ -252,6 +252,60 @@
   "timelineHint": "按披露日期倒序 · 严禁自媒体炒作 · 仅收录经核实的公司公告、监管审阅与权威深度调研",
   "timeline": [
     {
+      "date": "2026-12-18",
+      "tag": "集采规划",
+      "hot": true,
+      "t": "中国布局人形机器人标准体系，目标 2028 年前形成约 100 项关键标准",
+      "d": "据 Digitimes 报道，人形机器人标准体系建设路线设定至 2028 年形成约 100 项关键标准，覆盖整机接口、运动控制、安全认证与数据采集规范。标准先行有助于收敛丝杠、灵巧手电机与减速器等环节的规格定义，降低整机厂与供应商的适配与测试成本；但短期内也将抬高中小厂商的合规投入，加速产能与验证资质的马太效应。",
+      "src": "来源：Digitimes",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1McGdHUXJ2czlwSFZjNXJvcE9rVjFtVE1scUdvZkNXN0lWYXB2dXhpQ0lESWhWNG4wR1dWaDFZUnNLTVhPQTNGcWpCODFVOXlCSFQwN0pVWHB0R3FORnVHNTVRV25tMmxBX3FVLThwX1R4eUJKRVJ2MTNHbldCSTA?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "Toborlife AI 联合宇树在 CES 2027 演示人形机器人遥操作与 Toborverse 数据平台",
+      "d": "Toborlife AI 宣布将于 CES 2027 联合宇树展示人形机器人遥操作方案与 Toborverse 数据平台，重点呈现操作数据采集、标注与回流闭环。遥操作是当前 VLA 模型训练数据的主要来源，其采集效率与工位迁移成本直接决定具身智能迭代速度，展会期间需观察跨本体数据复用能力与真实工厂数据的迁移表现。",
+      "src": "来源：The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdTZEcDNfdmRIelZaOWNscTFnUW1OSERKS1hIekV5LWlCR0dSbmMySFFGQ1dCQ3ZiYWZ5NFFGWVBBcEE5UWg0NUVLdGJMc191cEx2LWJzbDAwaG1lRWhkSHlmb2lrNEtPWHdmT1hHN2owc0U4Skl6WTRLNDZYMC1mZ0t0MlpfSEQ5czdHbV8tNm5jY1BLVkpkRU5FdXg1UUhDUGg1OWRzM1lrZWJYQl9BcFZqVVFFdjhjZEgwZ3dMQ2p5TTBWcHFyUXVfaVlfWFhKbmRwWHlzTDA0ZnBlQW52Tm1IalFadmJlZmVTRWxOS1VnUFBuY01oaXBDbm1qYkdE?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "Agility Robotics 将于 CES 2027 展示下一代人形机器人能力，聚焦仓储与物流工位",
+      "d": "Agility Robotics 披露将在 CES 2027 展示下一代人形机器人的能力升级，方向集中在仓储与物流工位的搬运与分拣。此前该公司已与 AGCO 等工业客户开展工厂试点，本轮展示需验证新一代硬件在续航、负载与连续作业稳定性上的改进，以及从单工位试点向多机队列扩展的交付节奏。",
+      "src": "来源：Bisinfotech",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGdya2xnTHdORFRuRTZHM1pWZjBPSUdIR3BNV01ObUZHTlViaG54SlVfVWRpOGQ5RENXU1lYUGd4dmh4N0diYlplcmNLYTI3VzY2alRGUmlnMDE0NU9uemc2VlFaX0gtb2RzeXVPdkZKa1pFVjBzX1pmU1RwNDU3VURrZzBYZ09DN0c2RHFUSjJ4bkVWY2NVQ1RDdkFKNE91MnhIV1N3S1NPenpid3Fn?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "IL 公布人形机器人在汽车零部件工厂作业影像，同步扩展 Physical AI 业务",
+      "d": "韩国产业媒体公开 IL 人形机器人在汽车零部件工厂内的实际作业画面，该公司同步扩展 Physical AI 业务线。汽车零部件产线对节拍、重复定位精度与安全隔离要求较高，是当前人形机器人从演示走向工位交付的关键验证场景，后续需跟踪单机工时利用率、故障停机率与是否形成批量采购。",
+      "src": "来源：아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aX09ET2lhMTB5UlN3LVlpMVJXZUl3TFVxZ05Ldk5xWXk5Z29hcXJ1VU9HOTU2a3g3QnNuQXFCeEFUS2xUTW1kbEFuQ1c3NDc1NjFpb2FidzBlODhCRF94MUxCZlk?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "量产进展",
+      "hot": false,
+      "t": "YYForce 在新加坡诺富特酒店部署人形礼宾机器人，切入酒店服务场景",
+      "d": "YYForce 在新加坡诺富特酒店部署人形礼宾机器人，承接迎宾、信息查询与引导等交互任务。酒店场景对语音交互时延、多语言能力与室内导航鲁棒性要求较高，但动作复杂度相对较低，适合作为人形机器人服务业的早期商业化试点，需观察单机日均服务人次、人工替代比例与运营方复购意愿。",
+      "src": "来源：scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDQtSEVJWEhsOTdwYlExWmpUdkQxUnJWUXNScDUxaTdXa25NYzRERmI5ZUNvV2drRVE5YjN0aENjZWlnSnREZmNTUk5wNFdDcGpiVVlQM1N1MnZnMTBKc2R2dFVTcFkyOVRhem5xZ0RvQkJfT2ZXS1d4azVIMlA1Mzl2VXRpTjVPV2xkb1dUblhIbWYtTTl4aEI4MUdtUGNnTHBQRll0cVFVWHZaaEVyT25KdlB4UQ?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "AI Robotics Challenge 2026 以足球对抗验证人形机器人动态平衡与多机协同",
+      "d": "AI Robotics Challenge 2026 以足球对抗形式集中检验人形机器人的动态平衡、多机协同与实时决策能力。赛事对关节功率密度、控制频率与跌倒恢复能力形成极限压力测试，其技术表现可作为工业工位性能评估的侧证，但需区分竞技场景与实际产线节拍之间的迁移效率差异。",
+      "src": "来源：Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHJRRl85UGJoYTJZbWJJck8waVNiZkRaV002R2xjazQ2cmxLblFoOHUzbkkwRW5SamJ6dS1fUVpaczZWSVY0NWF2a1RXS1psbFV6bS1RdDJ4SHV2Nk13bHM5aWMwbm5pTE5DX0JRUUh5aFBoSHRFUVRwVEkwNUV4TnR1a01waWxpa0owOGc1bGZSLWJqY3pOd3EtME1Mb3B0Yk5MYmlHc2tyc1VyUUlFMXVDNGs0Zw?oc=5"
+    },
+    {
       "date": "2026-10-23",
       "tag": "技术验证",
       "hot": false,
@@ -286,60 +340,6 @@
       "d": "宇树 G1 人形机器人累计产量接近 20,000 台，创始人王兴兴表示物理 AI 已出现“被突破”迹象。产量数据反映本体制造与供应链爬坡进展，但交付质量、终端工位稼动率与订单兑现仍需持续验证。",
       "src": "来源：BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6Ynl6RGZ2SVNPR0c4TVJQVlB4N2NqOFlPUEVnS2w0bk9OUjhpUXk2RU1yemxqR1JaSXo1anpIVndFY0tQbmd1ZkFMYnRCRlA4dXROLWl0UXNfQ2kxYUVQMEdRTnFYS0s2dXJ1R29WNG5DUUFZNnc?oc=5"
-    },
-    {
-      "date": "2026-10-22",
-      "tag": "技术验证",
-      "hot": false,
-      "t": "英伟达扩展 Isaac 平台，发布新参考人形机器人与仿真管线",
-      "d": "英伟达在 GTC 柏林推进 Isaac 通用机器人平台，新增参考人形机器人、开发框架、仿真管线与数据集。该更新指向缩短本体开发与训练周期，强化仿真到现实的迁移效率，供应链影响集中于端侧算力与传感器配置。",
-      "src": "来源：NVIDIA Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSWlrTXdiY0hPLXRzcTlxMWNtdDhWa3h1Q1o1MXA5eV9wRXhXMEFKTUFDdTdwdzlnSHRGT1o5RC15ME5LSGVxbWRoTDVHYTlmLVdVaFF0alhTakVCUWF1cTVrSlRuXzJ4bF9HM25MdEVnTTZMZER1UmNKOFBvYkhOcTRuSVFlN3dMUVRxaDJoWW8tT3NVNWVfQVc0TnRpT0EwOTk3OVowWGg5clQ3QV9BMGl5VVY2elVtc19QY1RrazE1aG56S2NCbFhGU2lnWjNydmlmOFZPX21FR3VqNVAzcEwwOVBnM2lEMGphckZSSVY5RVNnWHc?oc=5"
-    },
-    {
-      "date": "2026-10-22",
-      "tag": "量产进展",
-      "hot": true,
-      "t": "特斯拉 Optimus 人形机器人开始从产线下线，进入量产启动阶段",
-      "d": "据 Business Insider 报道，特斯拉 Optimus 人形机器人开始从产线下线，进入量产启动阶段。后续需跟踪产线节拍、良率爬坡、供应链定点与整机 BOM 下探节奏，以及实际工位部署规模；量产节奏与汽车主业资源分配形成交叉约束。",
-      "src": "来源：Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSGs2ZWNWeGl6T3RYTXpyYTJNa2xGWjRMMmo3Q2EydnF0TzNndmpCVGVPNWtkOWVKTGpDejlNcl9GWTJiUV8waUd4WXdIdE1TbHpDRllXVTlaVGlaSDdYaHZkdjFGOVFqckFZQU81Mkg3aWdUQzFsa3E0aVdiWS02WGEwZ2JidVl1VVkwa3lzRTBwLUFGLUFfVFg1U3VpbW83MVE?oc=5"
-    },
-    {
-      "date": "2026-10-21",
-      "tag": "资本上市",
-      "hot": true,
-      "t": "宇树科技提示人形机器人估值风险，强调订单兑现与交付质量",
-      "d": "宇树科技公开提示人形机器人产业存在估值偏高风险，强调订单兑现、交付节奏与现金流质量应作为定价锚。该表态出现在公司上市后股价短期快速上行、随后开盘走低的背景下，市场对整机厂商盈利路径与零部件降价节奏的预期面临再校准，板块定价更依赖量产验证与真实回款。",
-      "src": "来源：KuCoin",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVBDd0Flc3NBMlNoUnNWZEItbF94MTBISWtQaklwTW5RWndFdDYwUF9zN3lJdEdtY1JlZG85OWIxUzFWZ2FOcUhKLU1ia21sa0lOUDhELUpneFdUSW4xMTJpM0c3VUlkR3AwOHVKUjdKLXIxSTBMOXk2V0lmemlXU1JfQms1amk5YzhfaUFrVWtJNGd3eklGSGZ0TU5DQkFPd25KWGpRa1pMQ0lXUGJTLWQtSy11V2JFUlBSZzZZRzUyc0FkSW1v?oc=5"
-    },
-    {
-      "date": "2026-10-21",
-      "tag": "技术验证",
-      "hot": false,
-      "t": "AGCO 与 Agility 在堪萨斯工厂启动人形机器人搬运试点",
-      "d": "AGCO 与 Agility Robotics 计划在堪萨斯州 Hesston 制造基地部署 Digit 人形机器人，先行承担物料搬运与产线辅助任务。项目处于试点阶段，核心验证连续班次作业稳定性、与既有输送线节拍匹配及安全冗余，尚未披露采购台数与正式量产定点。",
-      "src": "来源：Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSDhPNWttMFVkLTNmWGptRlFKT05pQi1DWG9GTnJtUE93NElrM2JBbzlTNEViTHRSOFFEbE9fb01icFlvcjlibVJaeWNuWE1wMjZMRkltWTFzSjQ2X2tFd29qb0t5dV9ZZF9ocWNZNmc5NjdnWWp0eEFkX0FMeFlFX0JtMUNLc08xMXB6SFRucnRWYUpKXzhwOTFSWVYtVEdj?oc=5"
-    },
-    {
-      "date": "2026-10-21",
-      "tag": "技术验证",
-      "hot": false,
-      "t": "OpenAI 将人形机器人首秀指向 2027 年，整机自研路径明确",
-      "d": "OpenAI 对外给出人形机器人首次亮相的 2027 年时间窗口，延续智能大脑优先、硬件本体后置的路线。该节点表明整机量产仍处前瞻阶段，短期供应链定点与 BOM 收敛更多取决于外部代工与关节模组选型，而非自有产线稼动率爬坡。",
-      "src": "来源：Ubergizmo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3VtbGdKUjF6Q0lrelY5VU4xbXNpQ0NkQTlpNmhwZnB1djNYVW9VdUFOVkVXRkludGFaOXczWnZwRUVLSmE1dE1VUzR2Zm1lNUNUUzVkMXdLSXVpdk50YnU5WXZsQ3VPczk3eUFjTTdDV2JjVnd2Wk81c1lyalZTbV9ZU203cnhJ?oc=5"
-    },
-    {
-      "date": "2026-10-21",
-      "tag": "出货统计",
-      "hot": true,
-      "t": "国务院新闻办：本年度人形机器人产量预计超过 10 万台",
-      "d": "国务院新闻办公室释放口径称，本年度中国人形机器人产量预计超过 10 万台，指向整机制造环节的产能释放。该统计若兑现，将检验核心关节、丝杠与灵巧手电机的批量供应能力，并推动单价中枢与良率曲线进入可比区间；后续需区分样机、试产与真实交付口径。",
-      "src": "来源：State Council Information Office",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZ0xyQlJRLUJIOC1lbFJNd21PLTViNWlkMVl4azJNazBINEMzZ213NVlTV2lTdUp6LWhGNUY1T0Z4SnhpRmE2dVA3MzZsU2U3cHRFckV5SmwzSDUtNlgyeFdlX0RDUG05OUxwWmFGZ3pZeUNEZy1kOXc1cGk?oc=5"
     }
   ],
   "footer": "数据说明：本看板由严肃机构投研框架驱动，数据源覆盖公司招股说明书（宇树科技）、上市公司定期报告（优必选科技 09880.HK）、工业现场联合测试通报（BMW / Figure AI）、权威研究机构统计（Counterpoint Research）及国家电网公开采购规划。未获得连续经审计披露之指标均标为观察条件或未接入，不构成任何投资建议或买卖指引。",
@@ -774,28 +774,28 @@
   },
   "catalysts": [
     {
-      "date": "2026-10",
-      "tag": "技术节点",
-      "title": "特斯拉 Optimus 产线爬坡与丝杠、灵巧手批量定点验证",
-      "watch": "跟踪量产节拍、C3 级丝杠与微型电机送样良率、正式 PO 节奏及 BOM 下探。"
-    },
-    {
-      "date": "2026-11",
+      "date": "2027-01",
       "tag": "展会与商业化",
-      "title": "高交会具身智能专馆与工厂工位实测验收",
-      "watch": "验证多机协同搬运工时、复购意向与验收标准，关注商用订单交付闭环。"
-    },
-    {
-      "date": "2026-12",
-      "tag": "集采招投标",
-      "title": "国家电网 2026 年具身智能第二批次集采开标",
-      "watch": "跟踪 500 台带电作业与双臂巡检份额分配、交付节点及单价中枢下移幅度。"
+      "title": "CES 2027 人形机器人集中亮相：遥操作、数据平台与下一代硬件",
+      "watch": "跟踪遥操作时延与跨本体数据复用能力、商用订单意向及服务场景付费模式。"
     },
     {
       "date": "2027-Q1",
       "tag": "量产交付",
-      "title": "Figure AI 与宝马斯帕坦堡工厂第二阶段扩量",
-      "watch": "跟踪 F.02 向 T2 平台产线切换、10 小时班次零干预率与服务费模式闭环。"
+      "title": "特斯拉 Optimus 产线爬坡与 C3 级丝杠、灵巧手电机批量定点",
+      "watch": "量产节拍、丝杠与微型电机送样良率、正式 PO 时点及 BOM 下探幅度构成主要预期差。"
+    },
+    {
+      "date": "2027-Q1",
+      "tag": "集采招投标",
+      "title": "国家电网 2027 年具身智能首批集采开标与份额分配",
+      "watch": "跟踪带电作业与双臂巡检台数、单价中枢下移幅度及交付验收节点。"
+    },
+    {
+      "date": "2027-Q2",
+      "tag": "技术节点",
+      "title": "人形机器人标准体系细则与安全认证要求征求意见落地",
+      "watch": "关注约 100 项关键标准的推进节奏、安全认证门槛对中小整机厂的出清效应。"
     }
   ],
   "optionSentinel": {
@@ -811,8 +811,8 @@
       "noiseAlert": "高噪声期权标的 · 85%+ 主营为电动车与储能，短期定价受汽车价格战与交付量主导，不参与主图制造 Beta 计算",
       "role": "全球技术范式策源与长三角供应链发包方 (Tier-0 Buyer)",
       "supplyChainAudit": {
-        "screwStatus": "C3 级行星滚柱丝杠送样已通过，外圆磨床批量一致性与特种材料交期构成约束，供应链定点尚未正式落地。",
-        "handMotorStatus": "10–12mm 灵巧手微型电机绕线良率爬坡，空心杯绕组一致性与磁材供给为主要瓶颈，等待批量 PO 确认。",
+        "screwStatus": "C3 级行星滚柱丝杠送样已通过，外圆磨床批量一致性与特种材料交期仍为主要约束，正式批量定点与 PO 尚未落地。",
+        "handMotorStatus": "10–12mm 灵巧手微型电机绕线良率处于爬坡阶段，空心杯绕组一致性与磁材供给为主要瓶颈，新场景水下密封带来额外验证项，批量 PO 待确认。",
         "targetBOM": "$20,000–$30,000 长期整机目标成本"
       }
     }
