@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-18 05:48",
+  "snapshot": "2026-12-18 09:13",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,7 +15,7 @@
       "previousClose": 9369.93,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-17",
-      "src": "^SOX 12-18 05:48 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-18 09:13 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -26,18 +26,18 @@
       "previousClose": 1343.79,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-17",
-      "src": "000688.SS 12-18 05:48 上海 · Yahoo Finance (000688.SS)"
+      "src": "000688.SS 12-18 09:13 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
       "symbol": "^KS11",
-      "price": 5153.66,
-      "chg": "+2.26%",
+      "price": 5216.36,
+      "chg": "+3.51%",
       "chgClass": "up",
       "previousClose": 5039.69,
       "tradingStatus": "LIVE",
-      "sessionDate": "2026-12-17",
-      "src": "^KS11 12-18 05:48 上海 · Yahoo Finance (^KS11)"
+      "sessionDate": "2026-12-18",
+      "src": "^KS11 12-18 09:13 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -466,7 +466,7 @@
         -37.45,
         -38.93,
         -38.57,
-        -37.18
+        -38.57
       ],
       "star50": [
         0.0,
@@ -781,8 +781,8 @@
         "name": "韩国KOSPI综合",
         "status": "TRADING",
         "statusLabel": "盘中交易 08:00-14:30",
-        "price": 5153.66,
-        "chg": "+2.26%",
+        "price": 5216.36,
+        "chg": "+3.51%",
         "chgClass": "up",
         "role": "全球存储与代工制造周期锚"
       },
@@ -944,13 +944,12 @@
       "zone": "warning",
       "v": "高于平常",
       "watch": "7%–9% 算平常。高于这个区间，说明全市场借钱买入变多。",
-      "value": 9.9,
-      "asOf": "2026-12-16",
-      "buyYi": 1387.65,
-      "marketAmountYi": 14017.4,
-      "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-16",
+      "value": 10.38,
+      "asOf": "2026-12-17",
+      "buyYi": 1403.38,
+      "marketAmountYi": 13514.17,
+      "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-17",
       "dates": [
-        "09-16",
         "09-17",
         "09-18",
         "09-21",
@@ -1009,10 +1008,10 @@
         "12-11",
         "12-14",
         "12-15",
-        "12-16"
+        "12-16",
+        "12-17"
       ],
       "shares": [
-        9.22,
         8.89,
         9.06,
         9.19,
@@ -1071,7 +1070,8 @@
         8.36,
         9.12,
         9.41,
-        9.9
+        9.9,
+        10.38
       ]
     }
   },
