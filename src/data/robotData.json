@@ -252,6 +252,51 @@
   "timelineHint": "按披露日期倒序 · 严禁自媒体炒作 · 仅收录经核实的公司公告、监管审阅与权威深度调研",
   "timeline": [
     {
+      "date": "2026-12-19",
+      "tag": "技术验证",
+      "hot": true,
+      "t": "宇树开源 300 小时 UnifoLM-WBT-Dataset V3.0，扩充人形操作数据底座",
+      "d": "宇树公开 300 小时级 UnifoLM-WBT-Dataset V3.0，覆盖人形机器人操作任务，面向外部开发者开放。该数据集旨在降低跨本体训练与策略迁移的数据获取门槛，验证重点是真实工位任务覆盖率、标注一致性与跨机型复用效率，为后续遥操作与 VLA 模型迭代提供训练基础。",
+      "src": "来源：Pandaily",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjFmV3F2U3dfU21VUHpYZS15TWVMZWdMTV9qXzJVSnRhcGRiWXdYOHZjaWoyemZQck1Gd1JEcTFKVWV4U21LalBjYmw1TkNHbE0xRXJjbkVCUU5EV2Y0NEF3YlcyekVscmFNOGxhWHlXSnYtamxyRUhBSHd1eFA0Nk5rT3dlZmc0aVpqSGJXOA?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "LG 电子与首尔大学规划 Physical AI 实验室，布局人形机器人",
+      "d": "LG 电子与首尔大学拟共建 Physical AI 实验室，围绕人形机器人感知、控制与数据训练开展联合研究。合作处于实验室规划阶段，尚未披露工位部署或量产定点；跟踪重点为研究团队规模、算力与数据基础设施配置，以及成果向家电与服务机器人产品线转化的路径。",
+      "src": "来源：AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2JtMlA2V3pSXzk4MGZqYkFOWlE1Z0UwM0Z6SkF2ZkdobGFFUk5naTROYjlyb2JvUWZmSUxFQkpVUjBXNmF1XzVrY3dIWkN5a09lZ0dsS3N5azFuVmJyakxGcXR5a1dDclVLUVI1UzBnM3hvYmE0ZmtoaXlrRGx1MlJOYnNVYzE5ekRZSF9JTk9nV1cxTEtmUVBaZXZQa285V2wxVzc0Z2lJRUlDWnZFVkZIY19YY3BfNVVFY1h3NA?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "量产进展",
+      "hot": true,
+      "t": "特斯拉 Optimus 量产时间表指向 2027 年规模化，产线爬坡待验证",
+      "d": "公开报道将特斯拉 Optimus 的规模化节点指向 2027 年，当前仍处产线爬坡与供应链定点验证期。市场关注量产节拍、C3 级丝杠与灵巧手微型电机的送样良率、正式 PO 时点及整机 BOM 下探幅度；在外部交付规模明确前，收入贡献与产能利用率保持观察。",
+      "src": "来源：TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2M1R0h0SlhXN0NyME96djdxUjVvbWdfUGpZNEZoWlVGeVpDTWZLcmpVN1JYQ2YyQ1dDVm1XWTFnQXNIVjJNY0NSZWlmOGdIRG1hZ1pZeFU2OFpJZER5VGYzQTlmZklQNDJLNU1XaGlCbi1lNWNhOC1xOG45ZTZTUkpMc0tVbXhR?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "英伟达发布 SuperSONIC 人形机器人 AI 方案，代码后续开放",
+      "d": "英伟达公布 SuperSONIC 人形机器人 AI 方案，相关代码尚未同步释出。该方案面向人形机器人运动控制与生成式策略训练，需在真实硬件上验证时延、稳定性与跨本体迁移效果；代码开放节奏、开发者接口完整度及与主流仿真平台的兼容性构成后续观察变量。",
+      "src": "来源：The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUVrUTlSQm5nMm1fN0xjVzVad2JMdzBoOGk5TVhkQTc2Yy11QUxOdzZWdnBCVl9mcFNLRV9HaWJPZDJ1OVE3Q09LTTFZYnRsaUYyU3lhSnNQUTR3WVJFV2p5aWFGelJudWxRZl9jdUpDbV9UcGNTSDJpc1ZNcnVTNmdzUG5SMHhaZEVxUHk2ZnFkNG9p?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "技术验证",
+      "hot": false,
+      "t": "亚马逊家用机器人 Sprout 演示稳定性承压，定价 5 万美元",
+      "d": "亚马逊家用机器人 Sprout 在演示中多次出现失稳，公开定价约 5 万美元；开发方表示家庭场景进入仍需数年。该案例显示家庭非结构化环境对动态平衡、抓取鲁棒性与安全冗余要求更高，短期商业化仍以受控工位与服务场景为主，家用规模交付时点保持观察。",
+      "src": "来源：BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNczlDMWFwemxqeWRydXoxeEVzNVREV3dRWUNNakNYTmhHRlFBdWlOSTFTeDVGRXJRZHZJWTZRMUExaWVoSVlONEFJT0Vyd3RTRlFyZjRKZjNHU1otRjNndzVtM2hUclBXQlJYVWRMcVVQVGNwV0E?oc=5"
+    },
+    {
       "date": "2026-12-18",
       "tag": "集采规划",
       "hot": true,
@@ -295,51 +340,6 @@
       "d": "YYForce 在新加坡诺富特酒店部署人形礼宾机器人，承接迎宾、信息查询与引导等交互任务。酒店场景对语音交互时延、多语言能力与室内导航鲁棒性要求较高，但动作复杂度相对较低，适合作为人形机器人服务业的早期商业化试点，需观察单机日均服务人次、人工替代比例与运营方复购意愿。",
       "src": "来源：scanx.trade",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDQtSEVJWEhsOTdwYlExWmpUdkQxUnJWUXNScDUxaTdXa25NYzRERmI5ZUNvV2drRVE5YjN0aENjZWlnSnREZmNTUk5wNFdDcGpiVVlQM1N1MnZnMTBKc2R2dFVTcFkyOVRhem5xZ0RvQkJfT2ZXS1d4azVIMlA1Mzl2VXRpTjVPV2xkb1dUblhIbWYtTTl4aEI4MUdtUGNnTHBQRll0cVFVWHZaaEVyT25KdlB4UQ?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "技术验证",
-      "hot": false,
-      "t": "AI Robotics Challenge 2026 以足球对抗验证人形机器人动态平衡与多机协同",
-      "d": "AI Robotics Challenge 2026 以足球对抗形式集中检验人形机器人的动态平衡、多机协同与实时决策能力。赛事对关节功率密度、控制频率与跌倒恢复能力形成极限压力测试，其技术表现可作为工业工位性能评估的侧证，但需区分竞技场景与实际产线节拍之间的迁移效率差异。",
-      "src": "来源：Newswav",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHJRRl85UGJoYTJZbWJJck8waVNiZkRaV002R2xjazQ2cmxLblFoOHUzbkkwRW5SamJ6dS1fUVpaczZWSVY0NWF2a1RXS1psbFV6bS1RdDJ4SHV2Nk13bHM5aWMwbm5pTE5DX0JRUUh5aFBoSHRFUVRwVEkwNUV4TnR1a01waWxpa0owOGc1bGZSLWJqY3pOd3EtME1Mb3B0Yk5MYmlHc2tyc1VyUUlFMXVDNGs0Zw?oc=5"
-    },
-    {
-      "date": "2026-10-23",
-      "tag": "技术验证",
-      "hot": false,
-      "t": "Bear Robotics 联合英伟达发布 KINO-2，推进人形操作能力",
-      "d": "据 Konsulteer 报道，Bear Robotics 发布 KINO-2 平台，并与英伟达合作强化人形机器人操作能力，重点在于从仿真到真机的策略迁移和双臂精细操作训练。该路径与此前 Isaac 平台扩展形成互补，但工位实测数据、交付节奏与客户验收标准尚未披露，产业链验证进展仍需观察。",
-      "src": "来源：Konsulteer",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0t3VDdiRk1BWFkzR2ZMSUxqY1dpUEJucGNnUWlKU05tRU1nXzRoX2YybUJlSThqOGhUakhiNHg1czZIQTd4eTRQYXpzLXR2Unhka29tMnB2bXI4REJYaDR4YWpNNXJ1bV9oVE4wTHpoYnl3X0p6dHFLLUFoNk1YUU1mUVVpa194Skp5RDRzZEdtemdtT2pNQURBUmNObkJCOTdhVVpkdktiQnVOYk5jQVlWR0oxQQ?oc=5"
-    },
-    {
-      "date": "2026-10-23",
-      "tag": "技术验证",
-      "hot": false,
-      "t": "宇树负责人预计人形机器人物理 AI 的临界节点在 1–2 年内出现",
-      "d": "宇树科技负责人接受《China Daily》采访时表示，人形机器人物理 AI 的“ChatGPT 时刻”预计在 1–2 年内出现，对应 2027–2028 年泛化操作能力窗口。该表态与公司此前“物理 AI 现突破迹象”的判断一致，但商业化兑现仍取决于工位实测通过率、灵巧手与丝杠的批量一致性及订单交付闭环。",
-      "src": "来源：China Daily Global Edition",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUWQ2VFdGMzk3d0pjdi1GV19QWXhLTTlaWGM3VGVBc0FnQ2sxYmp2X29KNTBzS0doSUYwMkw1a0NVa1hTYmdCVDZTQTQwT293cmFjaWZVRGJCS19pRjRUU2Z6LTk0QXg1TWkyX1pTT3V6OWdnc05pTmhQOUF6TlAzdkJn?oc=5"
-    },
-    {
-      "date": "2026-10-22",
-      "tag": "技术验证",
-      "hot": true,
-      "t": "宇树发布 H2-X 人形机器人，演示防刀击与举升车头能力",
-      "d": "宇树推出 H2-X 人形机器人，定位安保场景，演示防刀击与举升车头，标称最长 8 小时续航。该机型以武术动作展示运动控制与重载能力，技术验证侧重本体强度与平衡控制，商用落地仍待场景验收与供应链锁定。",
-      "src": "来源：South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVpVSHVtUVBwWDFQT1F5RXhSXzdjTGV1bk91OVVDRHJadV82bnd1bnBQcWE1UEdqbmJ3TERyMGJVTkN1Zks3cFpuYlhlRWpFdk9yODNueWtBMzhiNmJOUWlyLVAweDFJWXFQQ2VyQk1KcW5WdUt4REdUWldnTzMtdGt4dmZnaklBc0NRME5vVFFuS3FUbTNfcmJ4WUtLenlGd3VQYVpZbXNYWmM?oc=5"
-    },
-    {
-      "date": "2026-10-22",
-      "tag": "出货统计",
-      "hot": false,
-      "t": "宇树 G1 累计产量接近 2 万台，王兴兴称物理 AI 现突破迹象",
-      "d": "宇树 G1 人形机器人累计产量接近 20,000 台，创始人王兴兴表示物理 AI 已出现“被突破”迹象。产量数据反映本体制造与供应链爬坡进展，但交付质量、终端工位稼动率与订单兑现仍需持续验证。",
-      "src": "来源：BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6Ynl6RGZ2SVNPR0c4TVJQVlB4N2NqOFlPUEVnS2w0bk9OUjhpUXk2RU1yemxqR1JaSXo1anpIVndFY0tQbmd1ZkFMYnRCRlA4dXROLWl0UXNfQ2kxYUVQMEdRTnFYS0s2dXJ1R29WNG5DUUFZNnc?oc=5"
     }
   ],
   "footer": "数据说明：本看板由严肃机构投研框架驱动，数据源覆盖公司招股说明书（宇树科技）、上市公司定期报告（优必选科技 09880.HK）、工业现场联合测试通报（BMW / Figure AI）、权威研究机构统计（Counterpoint Research）及国家电网公开采购规划。未获得连续经审计披露之指标均标为观察条件或未接入，不构成任何投资建议或买卖指引。",
