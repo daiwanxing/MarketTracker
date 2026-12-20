@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-21 03:02",
+  "snapshot": "2026-12-21 07:03",
   "metrics": {
     "secTitle": "市场价格",
     "main": {
@@ -7,7 +7,7 @@
       "chg": "-1.00%",
       "chgClass": "down",
       "label": "伦敦金 XAU/USD · 美元/盎司",
-      "src": "XAU/USD 伦敦金现货 12-21 03:02 上海 · 昨收 3694.65（现价 3657.75/-1.00%） · gold-api.com",
+      "src": "XAU/USD 伦敦金现货 12-21 07:03 上海 · 昨收 3694.65（现价 3657.75/-1.00%） · gold-api.com",
       "refs": "",
       "quotes": {
         "gc": 3677.9,
@@ -3332,13 +3332,13 @@
     "table": [
       {
         "k": "期现基差 GC−现货",
-        "v": "+17.4 美元（12/21）",
-        "wk": "3675.2 − 3657.75",
-        "dir": "flat",
-        "src": "Yahoo GC=F − Sina hf_GC · 2026-12-21 03:02 上海",
-        "gc": 3675.2,
+        "v": "+23.2 美元（12/21）",
+        "wk": "3681.0 − 3657.75",
+        "dir": "up",
+        "src": "Yahoo GC=F − Sina hf_GC · 2026-12-21 07:03 上海",
+        "gc": 3681.0,
         "spot": 3657.75,
-        "basis": 17.4
+        "basis": 23.2
       },
       {
         "k": "COMEX 黄金商业净持仓",
@@ -3383,7 +3383,7 @@
         "src": "Yahoo Finance DX-Y.NYB",
         "quote": {
           "value": 106.44,
-          "chg": "+0.37%"
+          "chg": "+0.14%"
         }
       },
       {
@@ -3528,11 +3528,11 @@
     "comexGold": {
       "name": "COMEX 期金主力",
       "symbol": "GC=F",
-      "price": 3675.2,
-      "chg": "-1.14%",
-      "chgClass": "down",
+      "price": 3681.0,
+      "chg": "+0.08%",
+      "chgClass": "up",
       "unit": "$/oz",
-      "previousClose": 3717.5,
+      "previousClose": 3677.9,
       "src": "GC 纽约商品交易所 · 新浪行情"
     },
     "shau": {
