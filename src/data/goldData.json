@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-25 03:24",
+  "snapshot": "2026-12-25 07:54",
   "metrics": {
     "secTitle": "市场价格",
     "main": {
@@ -7,7 +7,7 @@
       "chg": "+0.35%",
       "chgClass": "up",
       "label": "伦敦金 XAU/USD · 美元/盎司",
-      "src": "XAU/USD 伦敦金现货 12-25 03:24 上海 · 昨收 3624.21（现价 3636.99/+0.35%） · gold-api.com",
+      "src": "XAU/USD 伦敦金现货 12-25 07:54 上海 · 昨收 3624.21（现价 3636.99/+0.35%） · gold-api.com",
       "refs": "",
       "quotes": {
         "gc": 3646.7,
@@ -3334,8 +3334,8 @@
         "k": "期现基差 GC−现货",
         "v": "+14.0 美元（12/25）",
         "wk": "3651.0 − 3636.99",
-        "dir": "down",
-        "src": "Yahoo GC=F − Sina hf_GC · 2026-12-25 03:24 上海",
+        "dir": "flat",
+        "src": "Yahoo GC=F − Sina hf_GC · 2026-12-25 07:54 上海",
         "gc": 3651.0,
         "spot": 3636.99,
         "basis": 14.0
@@ -3368,10 +3368,10 @@
         "signalText": "估值端主导压制",
         "src": "Yahoo Finance ^TNX",
         "quote": {
-          "value": 5.03,
+          "value": 5.028,
           "unit": "%",
           "session": "2026-12-24",
-          "bp": 0.2
+          "bp": 0.0
         }
       },
       {
