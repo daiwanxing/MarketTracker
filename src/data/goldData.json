@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-25 19:56",
+  "snapshot": "2026-12-26 02:27",
   "metrics": {
     "secTitle": "市场价格",
     "main": {
@@ -7,7 +7,7 @@
       "chg": "+0.35%",
       "chgClass": "up",
       "label": "伦敦金 XAU/USD · 美元/盎司",
-      "src": "XAU/USD 伦敦金现货 12-25 19:56 上海 · 昨收 3624.21（现价 3636.99/+0.35%） · gold-api.com",
+      "src": "XAU/USD 伦敦金现货 12-26 02:27 上海 · 昨收 3624.21（现价 3636.99/+0.35%） · gold-api.com",
       "refs": "",
       "quotes": {
         "gc": 3646.7,
@@ -3332,10 +3332,10 @@
     "table": [
       {
         "k": "期现基差 GC−现货",
-        "v": "+14.0 美元（12/25）",
+        "v": "+14.0 美元（12/26）",
         "wk": "3651.0 − 3636.99",
         "dir": "flat",
-        "src": "Yahoo GC=F − Sina hf_GC · 2026-12-25 19:56 上海",
+        "src": "Yahoo GC=F − Sina hf_GC · 2026-12-26 02:27 上海",
         "gc": 3651.0,
         "spot": 3636.99,
         "basis": 14.0
@@ -3538,11 +3538,11 @@
     "shau": {
       "name": "上海金现货",
       "symbol": "Au99.99",
-      "price": 782.02,
-      "chg": "-0.45%",
-      "chgClass": "down",
+      "price": 785.5,
+      "chg": "+0.42%",
+      "chgClass": "up",
       "unit": "元/克",
-      "previousClose": 785.59,
+      "previousClose": 782.25,
       "src": "Au99.99 上海黄金交易所现货 · 新浪行情"
     },
     "shfeGold": {
@@ -3557,17 +3557,17 @@
     }
   },
   "premium": {
-    "spreadUsd": 4.05,
-    "spreadRmb": 0.87,
-    "premiumRate": "+0.11%",
-    "zone": "NORMAL",
-    "zoneLabel": "正常中性死区",
+    "spreadUsd": 20.25,
+    "spreadRmb": 4.35,
+    "premiumRate": "+0.56%",
+    "zone": "HOT",
+    "zoneLabel": "境内买盘偏强",
     "deadband": [
       -5,
       8
     ],
     "percentile": 78.5,
-    "hint": "内外盘溢价 +$4.05/oz (正常中性死区)，汇率参照 6.6808。"
+    "hint": "内外盘溢价 +$20.25/oz (境内买盘偏强)，汇率参照 6.6808。"
   },
   "demandDynamics": {
     "westernEtf": {
