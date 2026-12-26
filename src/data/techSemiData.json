@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-26 12:41",
+  "snapshot": "2026-12-26 19:26",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,7 +15,7 @@
       "previousClose": 9831.27,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-24",
-      "src": "^SOX 12-26 12:41 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-26 19:26 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -26,7 +26,7 @@
       "previousClose": 1263.06,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-25",
-      "src": "000688.SS 12-26 12:41 上海 · Yahoo Finance (000688.SS)"
+      "src": "000688.SS 12-26 19:26 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
@@ -37,7 +37,7 @@
       "previousClose": 5223.44,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-24",
-      "src": "^KS11 12-26 12:41 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 12-26 19:26 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -779,8 +779,8 @@
       {
         "symbol": "^KS11",
         "name": "韩国KOSPI综合",
-        "status": "TRADING",
-        "statusLabel": "盘中交易 08:00-14:30",
+        "status": "CLOSED",
+        "statusLabel": "已收盘 14:30",
         "price": 5246.43,
         "chg": "+0.44%",
         "chgClass": "up",
@@ -971,7 +971,6 @@
       "marketAmountYi": 11982.7,
       "src": "东方财富融资买入额 / 腾讯日K沪深两市成交额 · 2026-12-24",
       "dates": [
-        "09-24",
         "09-28",
         "09-29",
         "09-30",
@@ -1033,7 +1032,6 @@
         "12-24"
       ],
       "shares": [
-        8.59,
         8.06,
         8.79,
         7.93,
