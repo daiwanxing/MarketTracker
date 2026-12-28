@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-28 04:22",
+  "snapshot": "2026-12-28 08:35",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,7 +15,7 @@
       "previousClose": 9831.27,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-24",
-      "src": "^SOX 12-28 04:22 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-28 08:35 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -26,18 +26,18 @@
       "previousClose": 1263.06,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-25",
-      "src": "000688.SS 12-28 04:22 上海 · Yahoo Finance (000688.SS)"
+      "src": "000688.SS 12-28 08:35 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
       "symbol": "^KS11",
-      "price": 5246.43,
-      "chg": "+0.44%",
-      "chgClass": "up",
-      "previousClose": 5223.44,
+      "price": 5186.46,
+      "chg": "-1.14%",
+      "chgClass": "down",
+      "previousClose": 5246.43,
       "tradingStatus": "LIVE",
-      "sessionDate": "2026-12-24",
-      "src": "^KS11 12-28 04:22 上海 · Yahoo Finance (^KS11)"
+      "sessionDate": "2026-12-28",
+      "src": "^KS11 12-28 08:35 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -742,8 +742,8 @@
     "zone": "danger",
     "methodNote": "申万电子+计算机+传媒+通信成交额 / 沪深两市成交额",
     "turnoverShare": {
-      "value": 41.16,
-      "tmtAmountYi": 5048.67,
+      "value": 41.18,
+      "tmtAmountYi": 5050.58,
       "marketAmountYi": 12264.97,
       "label": "TMT 成交额占比",
       "unit": "%",
@@ -781,9 +781,9 @@
         "name": "韩国KOSPI综合",
         "status": "TRADING",
         "statusLabel": "盘中交易 08:00-14:30",
-        "price": 5246.43,
-        "chg": "+0.44%",
-        "chgClass": "up",
+        "price": 5186.46,
+        "chg": "-1.14%",
+        "chgClass": "down",
         "role": "全球存储与代工制造周期锚"
       },
       {
