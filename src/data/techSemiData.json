@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-30 02:30",
+  "snapshot": "2026-12-30 08:06",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -9,13 +9,13 @@
     "sox": {
       "name": "费城半导体指数",
       "symbol": "^SOX",
-      "price": 9657.26,
-      "chg": "-1.71%",
+      "price": 9634.8,
+      "chg": "-1.94%",
       "chgClass": "down",
       "previousClose": 9825.07,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-29",
-      "src": "^SOX 12-30 02:30 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 12-30 08:06 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -26,7 +26,7 @@
       "previousClose": 1212.07,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-29",
-      "src": "000688.SS 12-30 02:30 上海 · Yahoo Finance (000688.SS)"
+      "src": "000688.SS 12-30 08:06 上海 · Yahoo Finance (000688.SS)"
     },
     "kospi": {
       "name": "韩国KOSPI指数",
@@ -37,7 +37,7 @@
       "previousClose": 5139.09,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-29",
-      "src": "^KS11 12-30 02:30 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 12-30 08:06 上海 · Yahoo Finance (^KS11)"
     }
   },
   "signal": {
@@ -339,7 +339,7 @@
         -22.14,
         -22.83,
         -22.19,
-        -23.51
+        -23.69
       ],
       "kospi": [
         0.0,
@@ -791,8 +791,8 @@
         "name": "费城半导体指数",
         "status": "CLOSED",
         "statusLabel": "已收盘 04:00",
-        "price": 9657.26,
-        "chg": "-1.71%",
+        "price": 9634.8,
+        "chg": "-1.94%",
         "chgClass": "down",
         "role": "全球AI算力先导资产定价基准"
       }
