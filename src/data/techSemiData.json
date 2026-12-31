@@ -1,5 +1,5 @@
 {
-  "snapshot": "2027-01-01 02:24",
+  "snapshot": "2027-01-01 07:59",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -9,13 +9,13 @@
     "sox": {
       "name": "费城半导体指数",
       "symbol": "^SOX",
-      "price": 9282.6,
-      "chg": "-2.20%",
+      "price": 9339.92,
+      "chg": "-1.60%",
       "chgClass": "down",
       "previousClose": 9491.35,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-31",
-      "src": "^SOX 01-01 02:24 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 01-01 07:59 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -39,7 +39,7 @@
       "previousClose": 5238.44,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-30",
-      "src": "^KS11 01-01 02:24 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 01-01 07:59 上海 · Yahoo Finance (^KS11)"
     },
     "holidayDrift": {
       "active": true,
@@ -48,8 +48,8 @@
       "reopeningDate": "2027-01-04",
       "sox": {
         "name": "费城半导体指数",
-        "basePrice": 9282.6,
-        "currentPrice": 9282.6,
+        "basePrice": 9339.92,
+        "currentPrice": 9339.92,
         "driftPct": "0.00%",
         "driftClass": ""
       },
@@ -361,7 +361,7 @@
         -20.12,
         -21.67,
         -22.84,
-        -24.53
+        -24.07
       ],
       "kospi": [
         0.0,
@@ -771,8 +771,8 @@
       "unit": "%",
       "desc": "申万电子+计算机+传媒+通信四行业成交额合计 / 沪深全市场成交额"
     },
-    "src": "申万一级行业与沪深市场快照 (asOf: 2026-12-31)",
-    "isHolidayFrozen": false
+    "src": "申万一级行业与沪深市场快照 (asOf: 2026-12-31 元旦休市封存)",
+    "isHolidayFrozen": true
   },
   "closingReview": {
     "asOf": "2026-12-19 13:38",
@@ -813,8 +813,8 @@
         "name": "费城半导体指数",
         "status": "CLOSED",
         "statusLabel": "已收盘 04:00",
-        "price": 9282.6,
-        "chg": "-2.20%",
+        "price": 9339.92,
+        "chg": "-1.60%",
         "chgClass": "down",
         "role": "全球AI算力先导资产定价基准"
       }
