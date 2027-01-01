@@ -1,5 +1,5 @@
 {
-  "snapshot": "2027-01-01 14:30",
+  "snapshot": "2027-01-01 23:35",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,7 +15,7 @@
       "previousClose": 9491.35,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-31",
-      "src": "^SOX 01-01 14:30 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 01-01 23:35 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -39,7 +39,7 @@
       "previousClose": 5238.44,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-30",
-      "src": "^KS11 01-01 14:30 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 01-01 23:35 上海 · Yahoo Finance (^KS11)"
     },
     "holidayDrift": {
       "active": true,
@@ -801,8 +801,8 @@
       {
         "symbol": "^KS11",
         "name": "韩国KOSPI综合",
-        "status": "TRADING",
-        "statusLabel": "盘中交易 08:00-14:30",
+        "status": "CLOSED",
+        "statusLabel": "已收盘 14:30",
         "price": 5177.8,
         "chg": "-1.16%",
         "chgClass": "down",
