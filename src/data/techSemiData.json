@@ -1,5 +1,5 @@
 {
-  "snapshot": "2027-01-01 07:59",
+  "snapshot": "2027-01-01 14:30",
   "head": {
     "kicker": "THEME 04 · TECH & SEMICONDUCTOR",
     "title": "科技指数宏观",
@@ -15,7 +15,7 @@
       "previousClose": 9491.35,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-31",
-      "src": "^SOX 01-01 07:59 上海 · Yahoo Finance (^SOX)"
+      "src": "^SOX 01-01 14:30 上海 · Yahoo Finance (^SOX)"
     },
     "star50": {
       "name": "科创50指数",
@@ -39,7 +39,7 @@
       "previousClose": 5238.44,
       "tradingStatus": "LIVE",
       "sessionDate": "2026-12-30",
-      "src": "^KS11 01-01 07:59 上海 · Yahoo Finance (^KS11)"
+      "src": "^KS11 01-01 14:30 上海 · Yahoo Finance (^KS11)"
     },
     "holidayDrift": {
       "active": true,
